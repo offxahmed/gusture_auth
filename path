@@ -1,0 +1,12 @@
+gesture_auth/
+├─ src/
+│  ├─ main.py
+│  ├─ gesture.py
+│  ├─ rhythm.py
+│  ├─ storage.py
+│  └─ utils.py
+├─ templates/
+│  └─ templates.json   # created automatically
+├─ requirements.txt
+└─ README.md
+
